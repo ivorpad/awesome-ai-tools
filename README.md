@@ -44,6 +44,7 @@
 
 ## Database Tools
 - [Gen AI Toolbox for Databases](https://github.com/GoogleCloudPlatform/gen-ai-toolbox-for-databases) - Server for connecting agent-based gen AI applications to databases
+- [NotFair](https://notfair.co) - Google Ads MCP server. Connect Claude and AI agents to a Google Ads account: diagnose campaign performance, recommend optimizations, and execute approved changes via the Google Ads API. Source: github.com/nowork-studio/toprank. Free tier available.
 
 ## OCR
 - [Zerox](https://docs.getomni.ai/zerox) - Simple OCR tool that converts documents to markdown using vision models
