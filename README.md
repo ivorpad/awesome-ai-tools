@@ -8,6 +8,7 @@
 - [Vector Stores](#vector-stores)
 - [Agents](#agents)
   - [Agent Memory](#agent-memory)
+  - [Agent Observability, Evals](#agent-observability-evals)
 - [Database Tools](#database-tools)
 - [OCR](#ocr)
 - [Document Intelligence](#document-intelligence)
@@ -41,6 +42,7 @@
 
 ### Agent Observability, Evals
 - [Langfuse](https://langfuse.com/) - Open Source LLM Engineering Platform for observability, evaluations, and user feedback
+- [Agent QA](https://github.com/vostride/agent-qa) - Source-available framework for evaluating AI agents on repeatable browser and mobile tasks, with trajectory capture and pass/fail assertions. Releases use FSL-1.1-ALv2 and convert to Apache-2.0 after two years.
 
 ## Database Tools
 - [Gen AI Toolbox for Databases](https://github.com/GoogleCloudPlatform/gen-ai-toolbox-for-databases) - Server for connecting agent-based gen AI applications to databases
